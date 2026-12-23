@@ -1,5 +1,5 @@
  
-### Assistant Professor (副研究员)
+### Assistant Professor (项目研究员)
 
 [Google Scholar page](https://scholar.google.com/citations?user=rQPFfuIAAAAJ&hl=en)
 
