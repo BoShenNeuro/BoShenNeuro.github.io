@@ -2,7 +2,7 @@
 ### Assistant Professor (项目研究员)
 
 [Google Scholar page](https://scholar.google.com/citations?user=rQPFfuIAAAAJ&hl=en)
-
+[Institute page (Chinese)](https://psych.cas.cn/sourcedb/cn/expert/202609/t20260902_8276359.html)[Institute page (English)](https://people.ucas.ac.cn/~shenb?language=en)
 <sub>_Contact at shenb_at_psych.ac.cn_</sub>
 
 ---
